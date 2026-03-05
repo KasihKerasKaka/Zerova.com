@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Coding in VS Code – Complete Guide</title>
+    <meta
+      name="description"
+      content="A complete, beginner‑friendly website that teaches you how to code efficiently using Visual Studio Code."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="theme-dark">
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="logo">
+          <span class="logo-mark">&lt;/&gt;</span>
+          <span class="logo-text">VS Code Lab</span>
+        </div>
+        <nav class="site-nav">
+          <button class="nav-toggle" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+          </button>
+          <ul class="nav-links">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#getting-started">Getting Started</a></li>
+            <li><a href="#features">Core Features</a></li>
+            <li><a href="#extensions">Extensions</a></li>
+            <li><a href="#workflows">Workflows</a></li>
+            <li><a href="#practice">500+ Practice Spots</a></li>
+          </ul>
+        </nav>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+          <span class="theme-icon">🌙</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="section hero">
+        <div class="container hero-inner">
+          <div class="hero-text">
+            <h1>Learn Coding Faster with VS Code</h1>
+            <p>
+              This interactive guide walks you through everything you need to
+              know to write, debug, and manage code efficiently in Visual
+              Studio Code.
+            </p>
+            <div class="hero-actions">
+              <a href="#getting-started" class="btn primary">Start the Guide</a>
+              <a href="#practice" class="btn ghost">Jump to 500+ Practice Locations</a>
+            </div>
+            <p class="hero-note">
+              All examples are written with beginners in mind, but powerful
+              enough for intermediate coders.
+            </p>
+          </div>
+          <div class="hero-panel">
+            <div class="editor-window">
+              <div class="editor-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+                <span class="editor-title">getting-started.py</span>
+              </div>
+              <pre class="code-block"><code>def hello_vscode():
+    name = input("Your name: ")
+    print(f"Hello, {name}! Welcome to VS Code.")
+
+
+if __name__ == "__main__":
+    # Run this in VS Code using the integrated terminal
+    hello_vscode()</code></pre>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="getting-started" class="section alt">
+        <div class="container">
+          <h2>Getting Started with Visual Studio Code</h2>
+          <p class="section-lead">
+            VS Code is a free, lightweight, and highly customizable code editor.
+            Follow these steps to install and configure it for productive coding.
+          </p>
+
+          <div class="grid two">
+            <article class="card">
+              <h3>1. Install VS Code</h3>
+              <ol class="steps">
+                <li>Go to the official VS Code website and download the installer.</li>
+                <li>Run the installer and keep the default options enabled.</li>
+                <li>Enable the option <strong>"Add to PATH"</strong> during installation if available.</li>
+              </ol>
+              <pre class="code-block"><code># Check VS Code command line
+code --version</code></pre>
+            </article>
+
+            <article class="card">
+              <h3>2. Open Your First Folder</h3>
+              <p>
+                VS Code works best when you open an entire folder as your
+                project.
+              </p>
+              <ol class="steps">
+                <li>Click <strong>File → Open Folder...</strong></li>
+                <li>Select a folder where you keep your code projects.</li>
+                <li>Use the Explorer panel to create new files.</li>
+              </ol>
+              <pre class="code-block"><code>// Example: main.js
+function main() {
+  console.log("VS Code is ready!");
+}
+
+main();</code></pre>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section">
+        <div class="container">
+          <h2>Core VS Code Features for Coding</h2>
+          <p class="section-lead">
+            Master these built‑in features to write code efficiently without
+            leaving your editor.
+          </p>
+
+          <div class="feature-grid">
+            <article class="card">
+              <h3>IntelliSense (Auto‑Completion)</h3>
+              <p>
+                IntelliSense suggests variables, functions, and imports as you
+                type. It speeds up coding and reduces errors.
+              </p>
+              <pre class="code-block"><code>// JavaScript example
+const numbers = [1, 2, 3, 4];
+
+numbers.forEach((number) =&gt; {
+  console.log(number);
+});</code></pre>
+            </article>
+
+            <article class="card">
+              <h3>Integrated Terminal</h3>
+              <p>
+                Run commands from inside VS Code instead of switching to a
+                separate terminal window.
+              </p>
+              <pre class="code-block"><code># Open integrated terminal
+Ctrl + `  # (backtick)
+
+# Run a Python file
+python main.py</code></pre>
+            </article>
+
+            <article class="card">
+              <h3>Multi‑Cursor Editing</h3>
+              <p>
+                Use multiple cursors to edit similar lines of code at once.
+              </p>
+              <pre class="code-block"><code>// Windows / Linux
+Alt + Click  # add cursor
+
+// macOS
+Option + Click</code></pre>
+            </article>
+
+            <article class="card">
+              <h3>Command Palette</h3>
+              <p>
+                Nearly every VS Code action can be triggered from the Command
+                Palette.
+              </p>
+              <pre class="code-block"><code>// Open Command Palette
+Ctrl + Shift + P
+
+// Example command
+"Format Document"</code></pre>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="extensions" class="section alt">
+        <div class="container">
+          <h2>Essential Extensions for Coding</h2>
+          <p class="section-lead">
+            Extensions turn VS Code into a powerful environment for any
+            programming language.
+          </p>
+
+          <div class="grid three">
+            <article class="card">
+              <h3>Python</h3>
+              <p>Provides IntelliSense, linting, debugging, and Jupyter support.</p>
+              <pre class="code-block"><code># Example: virtual environment
+python -m venv .venv
+.\.venv\Scripts\activate
+pip install requests</code></pre>
+            </article>
+
+            <article class="card">
+              <h3>ESLint</h3>
+              <p>Automatically checks your JavaScript / TypeScript code.</p>
+              <pre class="code-block"><code>// .eslintrc.json
+{
+  "env": { "browser": true, "es2021": true },
+  "extends": ["eslint:recommended"]
+}</code></pre>
+            </article>
+
+            <article class="card">
+              <h3>Prettier</h3>
+              <p>Formats your code consistently across the whole project.</p>
+              <pre class="code-block"><code>// .prettierrc
+{
+  "singleQuote": true,
+  "semi": true,
+  "trailingComma": "es5"
+}</code></pre>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="workflows" class="section">
+        <div class="container">
+          <h2>Everyday Coding Workflows</h2>
+          <p class="section-lead">
+            Combine features and extensions into smooth, repeatable workflows.
+          </p>
+
+          <div class="workflow-grid">
+            <article class="card">
+              <h3>Debugging Code</h3>
+              <ol class="steps">
+                <li>Set a breakpoint by clicking next to a line number.</li>
+                <li>Press <strong>F5</strong> or click the debug icon.</li>
+                <li>Inspect variables, step into functions, and watch expressions.</li>
+              </ol>
+              <pre class="code-block"><code>// Example: debug-friendly function
+function calculateTotal(items) {
+  let total = 0;
+  for (const item of items) {
+    total += item.price * item.quantity;
+  }
+  return total;
+}</code></pre>
+            </article>
+
+            <article class="card">
+              <h3>Working with Git</h3>
+              <ol class="steps">
+                <li>Initialize a repository: <code>git init</code></li>
+                <li>Stage changes in the Source Control panel.</li>
+                <li>Write a meaningful commit message and commit.</li>
+              </ol>
+              <pre class="code-block"><code># Initialize Git
+git init
+git add .
+git commit -m "Initial commit"</code></pre>
+            </article>
+
+            <article class="card">
+              <h3>Customizing Shortcuts</h3>
+              <p>
+                Open the keyboard shortcuts editor and search for your favorite
+                commands.
+              </p>
+              <pre class="code-block"><code>// settings.json snippet
+{
+  "editor.tabSize": 2,
+  "editor.formatOnSave": true,
+  "files.autoSave": "onFocusChange"
+}</code></pre>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="practice" class="section alt">
+        <div class="container">
+          <h2>500+ Coding Practice Locations</h2>
+          <p class="section-lead">
+            Below is a large practice library: more than 500 small, focused
+            coding locations where you can apply VS Code features. Scroll,
+            search, or filter to find exercises that match your current skill
+            level.
+          </p>
+
+          <div class="practice-controls">
+            <label class="field">
+              <span>Filter by topic</span>
+              <select id="topic-filter">
+                <option value="all">All topics</option>
+                <option value="python">Python</option>
+                <option value="javascript">JavaScript</option>
+                <option value="web">HTML &amp; CSS</option>
+                <option value="git">Git</option>
+                <option value="debugging">Debugging</option>
+                <option value="shortcuts">Shortcuts</option>
+                <option value="terminal">Terminal</option>
+              </select>
+            </label>
+
+            <label class="field">
+              <span>Search text</span>
+              <input
+                id="practice-search"
+                type="text"
+                placeholder="e.g. breakpoint, extension, commit..."
+              />
+            </label>
+          </div>
+
+          <div id="practice-list" class="practice-list" aria-live="polite"></div>
+
+          <p class="practice-meta">
+            Showing <span id="practice-count">0</span> coding locations. Use the
+            filters above to narrow down the list.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>Built specifically to teach coding with VS Code.</p>
+        <p class="footer-meta">
+          Toggle between light and dark themes, explore examples, and practice
+          in over 500 locations above.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </head>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5455909635573463"
+     crossorigin="anonymous"></script>
+<!-- Zerova -->
+<ins class="adsbygoogle"
+     style="display:block"
+     data-ad-client="ca-pub-5455909635573463"
+     data-ad-slot="4787342377"
+     data-ad-format="auto"
+     data-full-width-responsive="true"></ins>
+<script>
+     (adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+  </body>
+</html>
+
